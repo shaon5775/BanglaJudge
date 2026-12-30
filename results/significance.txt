@@ -1,0 +1,14 @@
+recon  Qwen2.5-7B-I n493 loss 0.065 p 0.0025 holm 0.0200 rec -0.036 p 1.0000 holm 1.0000 share -0.54 exact {'en': 0.53, 'bn': 0.44, 'bt': 0.48} mae {'en': 0.59, 'bn': 0.7, 'bt': 0.69}
+recon  Qwen3-8B     n495 loss 0.044 p 0.0030 holm 0.0210 rec -0.031 p 1.0000  exact {'en': 0.33, 'bn': 0.28, 'bt': 0.38} mae {'en': 0.96, 'bn': 1.1, 'bt': 0.88}
+recon  granite-3.3- n496 loss -0.005 p 1.0000 holm 1.0000 rec -0.041 p 1.0000  exact {'en': 0.28, 'bn': 0.24, 'bt': 0.27} mae {'en': 1.19, 'bn': 1.3, 'bt': 1.19}
+recon  Phi-4-mini-i n500 loss 0.094 p 0.0005 holm 0.0070 rec 0.042 p 0.0480 holm 0.1155 share 0.45 exact {'en': 0.34, 'bn': 0.28, 'bt': 0.35} mae {'en': 1.11, 'bn': 1.35, 'bt': 1.06}
+recon  Falcon3-7B-I n496 loss 0.187 p 0.0005 holm 0.0070 rec 0.145 p 0.0005 holm 0.0035 share 0.77 exact {'en': 0.31, 'bn': 0.2, 'bt': 0.27} mae {'en': 1.11, 'bn': 1.31, 'bt': 1.11}
+recon  prometheus-7 n496 loss 0.184 p 0.0005 holm 0.0070 rec 0.142 p 0.0005 holm 0.0035 share 0.78 exact {'en': 0.51, 'bn': 0.33, 'bt': 0.51} mae {'en': 0.66, 'bn': 0.95, 'bt': 0.65}
+recon  hercule-bn   n492 loss 0.007 p 0.3684 holm 1.0000 rec -0.045 p 1.0000  exact {'en': 0.65, 'bn': 0.61, 'bt': 0.6} mae {'en': 0.45, 'bn': 0.49, 'bt': 0.52}
+biggen Qwen2.5-7B-I n454 loss 0.047 p 0.1025 holm 0.5124 rec 0.015 p 0.6653  exact {'en': 0.33, 'bn': 0.33, 'bt': 0.35} mae {'en': 0.95, 'bn': 1.0, 'bt': 0.96}
+biggen Qwen3-8B     n460 loss 0.041 p 0.0675 holm 0.4049 rec -0.040 p 1.0000  exact {'en': 0.38, 'bn': 0.34, 'bt': 0.36} mae {'en': 0.97, 'bn': 1.02, 'bt': 0.97}
+biggen granite-3.3- n463 loss 0.006 p 0.8633 holm 1.0000 rec -0.024 p 1.0000  exact {'en': 0.26, 'bn': 0.24, 'bt': 0.26} mae {'en': 1.46, 'bn': 1.56, 'bt': 1.35}
+biggen Phi-4-mini-i n500 loss 0.121 p 0.0005 holm 0.0070 rec 0.086 p 0.0385 holm 0.1155 share 0.72 exact {'en': 0.26, 'bn': 0.24, 'bt': 0.28} mae {'en': 1.4, 'bn': 1.51, 'bt': 1.3}
+biggen Falcon3-7B-I n468 loss 0.195 p 0.0005 holm 0.0070 rec 0.206 p 0.0005 holm 0.0035 share 1.06 exact {'en': 0.24, 'bn': 0.22, 'bt': 0.26} mae {'en': 1.34, 'bn': 1.39, 'bt': 1.29}
+biggen prometheus-7 n462 loss 0.305 p 0.0005 holm 0.0070 rec 0.266 p 0.0005 holm 0.0035 share 0.87 exact {'en': 0.4, 'bn': 0.27, 'bt': 0.4} mae {'en': 0.93, 'bn': 1.19, 'bt': 0.91}
+biggen hercule-bn   n442 loss 0.044 p 0.1420 holm 0.5679 rec 0.010 p 0.8028  exact {'en': 0.37, 'bn': 0.36, 'bt': 0.33} mae {'en': 0.96, 'bn': 0.99, 'bt': 1.1}
